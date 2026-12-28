@@ -1,0 +1,38 @@
+AUTONOMOUS DATA ANALYST   /   PORTFOLIO EDITION
+================================================
+
+Extract the ZIP once. Keep this folder separate from your original project.
+The correct folder contains this file, dashboard.py, data and pages.
+
+1. See the result immediately
+   Open demo\Pricing_Review.html in your browser. No installation is needed.
+   Choose INR 300, then 500, then 1,200. Expect HOLD, 10% and 5%.
+   The extra INR 356.90 option shows the exact loss boundary.
+   This is a saved simulation. Live data and the local model need the app.
+
+2. Verify the project
+   Open this folder in VS Code. Select Terminal > New Terminal.
+   If you already have the packages from the previous project, run
+
+   python -X utf8 check_portfolio.py
+
+   The expected last PASS line is 273/273 offline checks.
+   For a fresh installation use the setup in README.md.
+
+3. Start the dashboard
+   In that same terminal run
+
+   python -m streamlit run dashboard.py --server.port 8505
+
+   Open http://localhost:8505 and keep the terminal open.
+   If port 8505 is busy, choose another port. Ctrl+C stops this run.
+
+4. Prepare your interview
+   See docs\Analyst_Demo_Guide.pdf for a two-minute demo.
+   See docs\ARCHITECTURE.md for the data flow and file map.
+   See docs\TESTING.md for the checks and troubleshooting.
+   See docs\GITHUB.md for repository preparation.
+
+The practice data and simulated scenarios ship with this copy. Earlier report
+history and personal chat memory do not travel with the ZIP. You do not need
+to run the earlier setup scripts or generate new demand data.

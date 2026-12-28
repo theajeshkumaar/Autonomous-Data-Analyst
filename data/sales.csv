@@ -1,0 +1,301 @@
+order_id,order_date,city,category,product,quantity,unit_price,status
+TN-1001,2026-09-01,Chennai,Office,Notebook set,1,199,Completed
+TN-1002,2026-09-01,Madurai,Office,Notebook set,2,199,Completed
+TN-1003,2026-09-02,Chennai,Electronics,Headphones,1,2199,Completed
+TN-1004,2026-09-02,Chennai,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1005,2026-09-02,Coimbatore,Office,Laptop stand,2,999,Refunded
+TN-1006,2026-09-03,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1007,2026-09-03,Coimbatore,Home,Desk lamp,1,849,Completed
+TN-1008,2026-09-03,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1009,2026-09-04,Coimbatore,Electronics,Headphones,2,2199,Refunded
+TN-1010,2026-09-04,Chennai,Office,Notebook set,2,199,Completed
+TN-1011,2026-09-04,Madurai,Electronics,Wireless mouse,1,699,Completed
+TN-1012,2026-09-04,Coimbatore,Office,Notebook set,3,199,Completed
+TN-1013,2026-09-05,Coimbatore,Electronics,Headphones,1,2199,Refunded
+TN-1014,2026-09-06,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1015,2026-09-07,Madurai,Electronics,Wireless mouse,2,699,Completed
+TN-1016,2026-09-07,Chennai,Office,Notebook set,3,199,Completed
+TN-1017,2026-09-07,Madurai,Home,Desk lamp,2,849,Completed
+TN-1018,2026-09-08,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1019,2026-09-08,Chennai,Electronics,Bluetooth speaker,3,1599,Completed
+TN-1020,2026-09-09,Coimbatore,Electronics,Headphones,3,2199,Completed
+TN-1021,2026-09-09,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1022,2026-09-09,Coimbatore,Electronics,Wireless mouse,3,699,Completed
+TN-1023,2026-09-09,Coimbatore,Office,Notebook set,1,199,Completed
+TN-1024,2026-09-09,Madurai,Electronics,Headphones,2,2199,Completed
+TN-1025,2026-09-09,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1026,2026-09-09,Chennai,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1027,2026-09-10,Coimbatore,Home,Water bottle,2,349,Completed
+TN-1028,2026-09-10,Chennai,Electronics,Headphones,1,2199,Completed
+TN-1029,2026-09-10,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1030,2026-09-10,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1031,2026-09-11,Madurai,Office,Notebook set,1,199,Completed
+TN-1032,2026-09-11,Chennai,Office,Notebook set,1,199,Cancelled
+TN-1033,2026-09-12,Coimbatore,Home,Desk lamp,2,849,Completed
+TN-1034,2026-09-13,Chennai,Office,Notebook set,1,199,Completed
+TN-1035,2026-09-14,Coimbatore,Office,Desk organiser,2,399,Completed
+TN-1036,2026-09-14,Coimbatore,Office,Laptop stand,3,999,Completed
+TN-1037,2026-09-14,Chennai,Office,Notebook set,1,199,Completed
+TN-1038,2026-09-15,Madurai,Office,Laptop stand,1,999,Completed
+TN-1039,2026-09-16,Madurai,Electronics,Headphones,3,2199,Cancelled
+TN-1040,2026-09-16,Madurai,Electronics,Headphones,1,2199,Completed
+TN-1041,2026-09-18,Chennai,Home,Water bottle,1,349,Cancelled
+TN-1042,2026-09-18,Madurai,Home,Desk lamp,2,849,Completed
+TN-1043,2026-09-18,Coimbatore,Office,Notebook set,1,199,Refunded
+TN-1044,2026-09-18,Chennai,Home,Desk lamp,1,849,Completed
+TN-1045,2026-09-18,Madurai,Office,Notebook set,1,199,Completed
+TN-1046,2026-09-19,Madurai,Home,Water bottle,1,349,Cancelled
+TN-1047,2026-09-19,Chennai,Office,Notebook set,1,199,Completed
+TN-1048,2026-09-19,Salem,Office,Laptop stand,1,999,Completed
+TN-1049,2026-09-20,Chennai,Office,Notebook set,1,199,Completed
+TN-1050,2026-09-20,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1051,2026-09-20,Coimbatore,Office,Notebook set,2,199,Completed
+TN-1052,2026-09-21,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1053,2026-09-21,Chennai,Home,Water bottle,1,349,Completed
+TN-1054,2026-09-21,Coimbatore,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1055,2026-09-21,Chennai,Office,Notebook set,3,199,Completed
+TN-1056,2026-09-21,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1057,2026-09-21,Coimbatore,Electronics,Wireless mouse,2,699,Completed
+TN-1058,2026-09-21,Salem,Electronics,Wireless mouse,3,699,Completed
+TN-1059,2026-09-22,Coimbatore,Home,Water bottle,2,349,Completed
+TN-1060,2026-09-22,Coimbatore,Office,Notebook set,1,199,Completed
+TN-1061,2026-09-22,Chennai,Electronics,Headphones,2,2199,Completed
+TN-1062,2026-09-22,Salem,Home,Water bottle,1,349,Completed
+TN-1063,2026-09-22,Chennai,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1064,2026-09-22,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1065,2026-09-23,Coimbatore,Electronics,Wireless mouse,1,699,Completed
+TN-1066,2026-09-23,Coimbatore,Office,Notebook set,2,199,Completed
+TN-1067,2026-09-23,Salem,Home,Desk lamp,1,849,Completed
+TN-1068,2026-09-24,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1069,2026-09-24,Salem,Home,Water bottle,1,349,Completed
+TN-1070,2026-09-24,Chennai,Home,Desk lamp,1,849,Completed
+TN-1071,2026-09-24,Chennai,Electronics,Headphones,2,2199,Completed
+TN-1072,2026-09-25,Coimbatore,Office,Laptop stand,2,999,Cancelled
+TN-1073,2026-09-26,Chennai,Electronics,Headphones,1,2199,Cancelled
+TN-1074,2026-09-27,Coimbatore,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1075,2026-09-28,Coimbatore,Office,Laptop stand,1,999,Completed
+TN-1076,2026-09-28,Chennai,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1077,2026-09-29,Madurai,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1078,2026-09-29,Coimbatore,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1079,2026-09-30,Madurai,Office,Laptop stand,1,999,Completed
+TN-1080,2026-09-30,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1081,2026-10-01,Salem,Office,Notebook set,1,199,Refunded
+TN-1082,2026-10-02,Chennai,Home,Water bottle,1,349,Completed
+TN-1083,2026-10-03,Madurai,Electronics,Bluetooth speaker,1,1599,Refunded
+TN-1084,2026-10-03,Chennai,Electronics,Headphones,1,2199,Completed
+TN-1085,2026-10-03,Salem,Electronics,Wireless mouse,1,699,Completed
+TN-1086,2026-10-03,Coimbatore,Office,Notebook set,3,199,Completed
+TN-1087,2026-10-03,Chennai,Office,Notebook set,1,199,Completed
+TN-1088,2026-10-03,Salem,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1089,2026-10-04,Chennai,Home,Water bottle,1,349,Completed
+TN-1090,2026-10-04,Chennai,Office,Notebook set,1,199,Cancelled
+TN-1091,2026-10-04,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1092,2026-10-04,Coimbatore,Office,Notebook set,1,199,Completed
+TN-1093,2026-10-05,Madurai,Electronics,Wireless mouse,3,699,Completed
+TN-1094,2026-10-05,Chennai,Electronics,Headphones,1,2199,Completed
+TN-1095,2026-10-05,Madurai,Electronics,Headphones,1,2199,Completed
+TN-1096,2026-10-06,Coimbatore,Home,Water bottle,2,349,Completed
+TN-1097,2026-10-06,Salem,Electronics,Headphones,2,2199,Completed
+TN-1098,2026-10-06,Coimbatore,Office,Desk organiser,1,399,Completed
+TN-1099,2026-10-06,Madurai,Electronics,Headphones,2,2199,Completed
+TN-1100,2026-10-06,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1101,2026-10-06,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1102,2026-10-07,Madurai,Home,Water bottle,1,349,Completed
+TN-1103,2026-10-07,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1104,2026-10-08,Coimbatore,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1105,2026-10-08,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1106,2026-10-08,Coimbatore,Electronics,Headphones,2,2199,Completed
+TN-1107,2026-10-08,Salem,Office,Laptop stand,2,999,Completed
+TN-1108,2026-10-08,Coimbatore,Electronics,Bluetooth speaker,3,1599,Completed
+TN-1109,2026-10-08,Salem,Office,Notebook set,1,199,Completed
+TN-1110,2026-10-09,Chennai,Electronics,Headphones,1,2199,Completed
+TN-1111,2026-10-09,Madurai,Electronics,Wireless mouse,2,699,Refunded
+TN-1112,2026-10-09,Chennai,Home,Desk lamp,1,849,Cancelled
+TN-1113,2026-10-09,Coimbatore,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1114,2026-10-10,Coimbatore,Home,Desk lamp,1,849,Completed
+TN-1115,2026-10-10,Coimbatore,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1116,2026-10-11,Chennai,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1117,2026-10-11,Salem,Home,Desk lamp,2,849,Completed
+TN-1118,2026-10-11,Madurai,Office,Desk organiser,1,399,Completed
+TN-1119,2026-10-11,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1120,2026-10-11,Madurai,Home,Desk lamp,2,849,Completed
+TN-1121,2026-10-11,Madurai,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1122,2026-10-13,Coimbatore,Home,Water bottle,2,349,Cancelled
+TN-1123,2026-10-13,Chennai,Electronics,Wireless mouse,1,699,Cancelled
+TN-1124,2026-10-14,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1125,2026-10-15,Chennai,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1126,2026-10-15,Chennai,Electronics,Headphones,2,2199,Completed
+TN-1127,2026-10-15,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1128,2026-10-15,Salem,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1129,2026-10-16,Coimbatore,Electronics,Wireless mouse,1,699,Completed
+TN-1130,2026-10-16,Chennai,Electronics,Headphones,1,2199,Refunded
+TN-1131,2026-10-16,Coimbatore,Electronics,Headphones,2,2199,Completed
+TN-1132,2026-10-16,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1133,2026-10-16,Chennai,Electronics,Headphones,1,2199,Completed
+TN-1134,2026-10-17,Coimbatore,Office,Laptop stand,1,999,Completed
+TN-1135,2026-10-17,Salem,Office,Laptop stand,1,999,Completed
+TN-1136,2026-10-18,Salem,Home,Water bottle,1,349,Completed
+TN-1137,2026-10-18,Chennai,Home,Water bottle,2,349,Cancelled
+TN-1138,2026-10-18,Chennai,Electronics,Headphones,1,2199,Completed
+TN-1139,2026-10-18,Chennai,Electronics,Headphones,1,2199,Completed
+TN-1140,2026-10-18,Chennai,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1141,2026-10-18,Chennai,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1142,2026-10-18,Chennai,Home,Water bottle,2,349,Completed
+TN-1143,2026-10-18,Madurai,Home,Desk lamp,1,849,Completed
+TN-1144,2026-10-18,Salem,Electronics,Headphones,1,2199,Completed
+TN-1145,2026-10-18,Chennai,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1146,2026-10-18,Salem,Electronics,Headphones,1,2199,Completed
+TN-1147,2026-10-20,Chennai,Electronics,Bluetooth speaker,1,1599,Cancelled
+TN-1148,2026-10-20,Chennai,Home,Water bottle,1,349,Completed
+TN-1149,2026-10-20,Coimbatore,Electronics,Headphones,2,2199,Completed
+TN-1150,2026-10-20,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1151,2026-10-20,Chennai,Home,Water bottle,1,349,Completed
+TN-1152,2026-10-21,Madurai,Home,Desk lamp,1,849,Completed
+TN-1153,2026-10-21,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1154,2026-10-22,Madurai,Electronics,Headphones,1,2199,Completed
+TN-1155,2026-10-22,Chennai,Electronics,Headphones,2,2199,Completed
+TN-1156,2026-10-22,Salem,Office,Desk organiser,2,399,Completed
+TN-1157,2026-10-22,Chennai,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1158,2026-10-23,Coimbatore,Office,Notebook set,2,199,Completed
+TN-1159,2026-10-23,Chennai,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1160,2026-10-23,Coimbatore,Electronics,Wireless mouse,1,699,Completed
+TN-1161,2026-10-23,Coimbatore,Electronics,Wireless mouse,1,699,Completed
+TN-1162,2026-10-24,Chennai,Office,Desk organiser,1,399,Completed
+TN-1163,2026-10-25,Coimbatore,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1164,2026-10-26,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1165,2026-10-26,Coimbatore,Office,Laptop stand,2,999,Completed
+TN-1166,2026-10-26,Chennai,Office,Desk organiser,3,399,Completed
+TN-1167,2026-10-27,Madurai,Electronics,Headphones,1,2199,Completed
+TN-1168,2026-10-27,Chennai,Electronics,Wireless mouse,3,699,Completed
+TN-1169,2026-10-28,Coimbatore,Office,Notebook set,1,199,Completed
+TN-1170,2026-10-29,Coimbatore,Electronics,Headphones,1,2199,Completed
+TN-1171,2026-10-29,Chennai,Electronics,Bluetooth speaker,1,1599,Refunded
+TN-1172,2026-10-29,Chennai,Electronics,Headphones,2,2199,Completed
+TN-1173,2026-10-29,Coimbatore,Office,Notebook set,2,199,Completed
+TN-1174,2026-10-29,Salem,Electronics,Wireless mouse,1,699,Completed
+TN-1175,2026-10-30,Coimbatore,Electronics,Headphones,3,2199,Completed
+TN-1176,2026-10-30,Salem,Office,Notebook set,1,199,Completed
+TN-1177,2026-10-30,Chennai,Electronics,Headphones,1,2199,Completed
+TN-1178,2026-10-31,Coimbatore,Home,Desk lamp,2,849,Completed
+TN-1179,2026-10-31,Chennai,Electronics,Headphones,3,2199,Cancelled
+TN-1180,2026-10-31,Salem,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1181,2026-11-01,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1182,2026-11-01,Coimbatore,Home,Desk lamp,1,849,Completed
+TN-1183,2026-11-01,Salem,Office,Desk organiser,2,399,Completed
+TN-1184,2026-11-01,Salem,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1185,2026-11-01,Coimbatore,Office,Notebook set,1,199,Cancelled
+TN-1186,2026-11-01,Chennai,Office,Desk organiser,1,399,Completed
+TN-1187,2026-11-02,Madurai,Home,Water bottle,1,349,Completed
+TN-1188,2026-11-02,Chennai,Home,Water bottle,2,349,Completed
+TN-1189,2026-11-02,Salem,Home,Water bottle,1,349,Completed
+TN-1190,2026-11-02,Madurai,Electronics,Wireless mouse,2,699,Completed
+TN-1191,2026-11-02,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1192,2026-11-02,Chennai,Office,Desk organiser,1,399,Completed
+TN-1193,2026-11-02,Chennai,Home,Desk lamp,1,849,Completed
+TN-1194,2026-11-02,Salem,Electronics,Wireless mouse,1,699,Completed
+TN-1195,2026-11-02,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1196,2026-11-02,Chennai,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1197,2026-11-03,Chennai,Office,Desk organiser,1,399,Completed
+TN-1198,2026-11-03,Chennai,Electronics,Wireless mouse,1,699,Refunded
+TN-1199,2026-11-03,Madurai,Home,Desk lamp,1,849,Completed
+TN-1200,2026-11-04,Madurai,Office,Notebook set,1,199,Completed
+TN-1201,2026-11-04,Chennai,Office,Desk organiser,1,399,Completed
+TN-1202,2026-11-04,Chennai,Office,Notebook set,1,199,Completed
+TN-1203,2026-11-04,Salem,Office,Notebook set,1,199,Completed
+TN-1204,2026-11-05,Madurai,Office,Notebook set,2,199,Completed
+TN-1205,2026-11-05,Chennai,Electronics,Wireless mouse,1,699,Refunded
+TN-1206,2026-11-05,Chennai,Office,Laptop stand,1,999,Completed
+TN-1207,2026-11-05,Salem,Office,Laptop stand,1,999,Completed
+TN-1208,2026-11-05,Coimbatore,Office,Notebook set,1,199,Completed
+TN-1209,2026-11-06,Coimbatore,Home,Water bottle,3,349,Completed
+TN-1210,2026-11-06,Salem,Electronics,Wireless mouse,2,699,Completed
+TN-1211,2026-11-06,Coimbatore,Office,Desk organiser,3,399,Completed
+TN-1212,2026-11-06,Coimbatore,Home,Desk lamp,1,849,Completed
+TN-1213,2026-11-07,Chennai,Electronics,Wireless mouse,2,699,Cancelled
+TN-1214,2026-11-07,Chennai,Home,Water bottle,1,349,Completed
+TN-1215,2026-11-07,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1216,2026-11-08,Chennai,Home,Water bottle,2,349,Completed
+TN-1217,2026-11-08,Madurai,Office,Laptop stand,1,999,Cancelled
+TN-1218,2026-11-08,Chennai,Office,Notebook set,1,199,Completed
+TN-1219,2026-11-08,Chennai,Home,Water bottle,1,349,Completed
+TN-1220,2026-11-08,Chennai,Home,Water bottle,1,349,Completed
+TN-1221,2026-11-08,Madurai,Office,Laptop stand,1,999,Completed
+TN-1222,2026-11-10,Chennai,Electronics,Wireless mouse,1,699,Cancelled
+TN-1223,2026-11-10,Chennai,Home,Water bottle,1,349,Completed
+TN-1224,2026-11-11,Salem,Electronics,Wireless mouse,1,699,Completed
+TN-1225,2026-11-11,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1226,2026-11-11,Madurai,Office,Notebook set,3,199,Completed
+TN-1227,2026-11-11,Coimbatore,Office,Notebook set,1,199,Completed
+TN-1228,2026-11-11,Chennai,Office,Notebook set,2,199,Completed
+TN-1229,2026-11-12,Coimbatore,Office,Notebook set,2,199,Completed
+TN-1230,2026-11-12,Coimbatore,Office,Notebook set,1,199,Completed
+TN-1231,2026-11-12,Madurai,Home,Water bottle,3,349,Completed
+TN-1232,2026-11-13,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1233,2026-11-13,Chennai,Office,Notebook set,2,199,Completed
+TN-1234,2026-11-13,Madurai,Office,Notebook set,1,199,Completed
+TN-1235,2026-11-13,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1236,2026-11-13,Coimbatore,Office,Desk organiser,2,399,Completed
+TN-1237,2026-11-13,Chennai,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1238,2026-11-13,Coimbatore,Office,Notebook set,1,199,Completed
+TN-1239,2026-11-14,Coimbatore,Office,Notebook set,3,199,Completed
+TN-1240,2026-11-14,Chennai,Office,Notebook set,1,199,Completed
+TN-1241,2026-11-14,Coimbatore,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1242,2026-11-15,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1243,2026-11-15,Madurai,Electronics,Wireless mouse,2,699,Completed
+TN-1244,2026-11-15,Salem,Office,Notebook set,1,199,Completed
+TN-1245,2026-11-15,Chennai,Office,Laptop stand,1,999,Completed
+TN-1246,2026-11-16,Chennai,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1247,2026-11-16,Madurai,Electronics,Wireless mouse,1,699,Completed
+TN-1248,2026-11-16,Madurai,Electronics,Wireless mouse,1,699,Cancelled
+TN-1249,2026-11-16,Madurai,Home,Desk lamp,1,849,Completed
+TN-1250,2026-11-16,Madurai,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1251,2026-11-16,Coimbatore,Office,Desk organiser,1,399,Completed
+TN-1252,2026-11-17,Chennai,Electronics,Headphones,1,2199,Completed
+TN-1253,2026-11-18,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1254,2026-11-18,Madurai,Home,Water bottle,1,349,Refunded
+TN-1255,2026-11-18,Coimbatore,Office,Notebook set,1,199,Completed
+TN-1256,2026-11-19,Chennai,Home,Water bottle,1,349,Completed
+TN-1257,2026-11-19,Madurai,Home,Water bottle,2,349,Completed
+TN-1258,2026-11-19,Chennai,Office,Desk organiser,3,399,Completed
+TN-1259,2026-11-19,Chennai,Office,Desk organiser,1,399,Completed
+TN-1260,2026-11-19,Coimbatore,Electronics,Wireless mouse,2,699,Completed
+TN-1261,2026-11-19,Madurai,Office,Notebook set,2,199,Completed
+TN-1262,2026-11-19,Coimbatore,Electronics,Bluetooth speaker,1,1599,Completed
+TN-1263,2026-11-20,Madurai,Electronics,Wireless mouse,3,699,Completed
+TN-1264,2026-11-20,Chennai,Electronics,Bluetooth speaker,1,1599,Cancelled
+TN-1265,2026-11-21,Salem,Office,Notebook set,2,199,Completed
+TN-1266,2026-11-21,Chennai,Office,Notebook set,1,199,Completed
+TN-1267,2026-11-21,Salem,Office,Notebook set,3,199,Completed
+TN-1268,2026-11-21,Chennai,Home,Water bottle,1,349,Completed
+TN-1269,2026-11-21,Chennai,Office,Notebook set,1,199,Completed
+TN-1270,2026-11-22,Coimbatore,Home,Water bottle,1,349,Completed
+TN-1271,2026-11-23,Chennai,Electronics,Bluetooth speaker,3,1599,Completed
+TN-1272,2026-11-23,Chennai,Home,Desk lamp,1,849,Completed
+TN-1273,2026-11-23,Chennai,Electronics,Bluetooth speaker,2,1599,Completed
+TN-1274,2026-11-24,Madurai,Electronics,Wireless mouse,2,699,Completed
+TN-1275,2026-11-24,Salem,Home,Desk lamp,1,849,Completed
+TN-1276,2026-11-25,Chennai,Home,Water bottle,1,349,Refunded
+TN-1277,2026-11-25,Coimbatore,Office,Notebook set,3,199,Completed
+TN-1278,2026-11-25,Coimbatore,Office,Desk organiser,1,399,Cancelled
+TN-1279,2026-11-25,Coimbatore,Electronics,Wireless mouse,1,699,Refunded
+TN-1280,2026-11-25,Chennai,Electronics,Headphones,2,2199,Completed
+TN-1281,2026-11-26,Chennai,Office,Desk organiser,1,399,Completed
+TN-1282,2026-11-26,Madurai,Office,Laptop stand,1,999,Completed
+TN-1283,2026-11-26,Coimbatore,Electronics,Bluetooth speaker,1,1599,Cancelled
+TN-1284,2026-11-26,Chennai,Office,Notebook set,1,199,Completed
+TN-1285,2026-11-26,Salem,Office,Notebook set,3,199,Cancelled
+TN-1286,2026-11-27,Coimbatore,Office,Notebook set,1,199,Cancelled
+TN-1287,2026-11-27,Coimbatore,Electronics,Wireless mouse,1,699,Completed
+TN-1288,2026-11-27,Chennai,Home,Water bottle,1,349,Completed
+TN-1289,2026-11-27,Salem,Home,Water bottle,1,349,Completed
+TN-1290,2026-11-27,Coimbatore,Office,Notebook set,1,199,Refunded
+TN-1291,2026-11-28,Madurai,Office,Desk organiser,1,399,Completed
+TN-1292,2026-11-28,Madurai,Home,Water bottle,1,349,Completed
+TN-1293,2026-11-28,Madurai,Home,Water bottle,1,349,Completed
+TN-1294,2026-11-28,Coimbatore,Office,Desk organiser,1,399,Completed
+TN-1295,2026-11-29,Madurai,Office,Notebook set,3,199,Completed
+TN-1296,2026-11-30,Chennai,Office,Desk organiser,1,399,Completed
+TN-1297,2026-11-30,Madurai,Office,Notebook set,1,199,Completed
+TN-1298,2026-11-30,Coimbatore,Office,Notebook set,1,199,Completed
+TN-1299,2026-11-30,Chennai,Electronics,Wireless mouse,1,699,Completed
+TN-1300,2026-11-30,Coimbatore,Home,Water bottle,1,349,Completed

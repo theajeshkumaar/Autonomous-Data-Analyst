@@ -1,0 +1,43 @@
+# Python and local tools
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv*/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local settings and saved conversations
+.env
+.env.*
+.streamlit/secrets.toml
+.autonomous_data_analyst/
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.log
+
+# Reports and user imports
+outputs/
+uploads/
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.html
+data/*
+!data/sales.csv
+!data/simulated_demand.csv
+!demo/Pricing_Review.html

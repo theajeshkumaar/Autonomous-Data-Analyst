@@ -1,0 +1,6 @@
+-r requirements-core.txt
+# Streamlit, dashboard charts and optional PNG reports
+streamlit>=1.51,<2
+plotly>=5.20,<7
+matplotlib>=3.8,<3.11
+seaborn>=0.13,<0.14
