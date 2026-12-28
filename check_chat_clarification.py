@@ -1,6 +1,6 @@
-"""Test Step 51 using the practice CSV, simulated memory and simulated Ollama replies.
+"""Test chat clarification using the practice CSV, simulated memory and simulated Ollama replies.
 
-Place beside agent_chat.py and run python check_step51.py. No model is needed.
+Place beside agent_chat.py and run python check_chat_clarification.py. No model is needed.
 """
 import json
 import unittest

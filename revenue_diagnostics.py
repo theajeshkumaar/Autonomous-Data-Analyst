@@ -1,7 +1,7 @@
 """Step 19. Explain the arithmetic behind a change in completed-order revenue.
 
 The existing data cleaner runs before this module. One row is one order.
-Run check_step19.py to test the calculations without opening Streamlit.
+Run check_ask_sales.py to test the calculations without opening Streamlit.
 """
 import sqlite3
 from contextlib import closing

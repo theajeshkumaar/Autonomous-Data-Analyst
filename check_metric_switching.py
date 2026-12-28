@@ -1,4 +1,4 @@
-"""Run python check_step55.py with the original practice CSV. No Ollama needed."""
+"""Run python check_metric_switching.py with the original practice CSV. No Ollama needed."""
 import unittest
 from unittest.mock import patch
 

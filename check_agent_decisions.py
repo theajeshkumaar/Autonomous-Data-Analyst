@@ -1,4 +1,4 @@
-"""Step 50. Run python check_step50.py with the original practice sales.csv.
+"""Run python check_agent_decisions.py with the original practice sales.csv.
 
 These tests use the project's real data checks, SQL, Pandas and validation.
 Saved questions, similarity scores and responses from Qwen are simulated.
@@ -50,7 +50,7 @@ def check(name, question, expected, contains, *, responses=(), bad_rows=False,
 
 def run():
     before = SOURCE.read_bytes()
-    print("Step 50 | Practice data | Simulated model replies")
+    print("Agent decisions | Practice data | Simulated model replies")
     check("No cost data", "What was our profit in November?", "MISSING DATA", "Product costs")
     check("Missing month", "How was business?", "CLARIFY", "Which two months")
     check("Unknown place", "Show revenue for Mumbai in November", "CLARIFY", "mumbai")

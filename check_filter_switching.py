@@ -1,4 +1,4 @@
-"""Run python check_step53.py using the original practice CSV.
+"""Run python check_filter_switching.py using the original practice CSV.
 
 The tests use real SQL and Pandas. Simulated memory and Ollama replies check
 the optional live path without making any network requests.

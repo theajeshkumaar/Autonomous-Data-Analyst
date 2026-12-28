@@ -19,7 +19,7 @@ The runner copies project code, SQL, the two CSVs and the bundled demo into a te
 | Discount comparison | 12 | Resolve ties and consider the 0% baseline |
 | Loss policy | 12 | Allow equality and reject excess loss |
 | Hold scenarios | 12 | Evaluate sales and cost changes separately |
-| SQL and reliability | 16 | Check Step 1 totals, product SQL and growth cases |
+| SQL and reliability | 16 | Check completed-order totals, product SQL and growth cases |
 | Pricing agent | 17 | Stop unsupported requests and prevent stale reports |
 | Dashboard calculations | 12 | Reconcile five offers and 20 periods |
 | Portfolio and export | 12 | Compare the saved report with current calculations and reject duplicate periods |
@@ -38,7 +38,7 @@ Extra local runs exercised six chart exports, a forced ₹1 revenue discrepancy,
 3. In **Ask Sales**, type “Why did revenue decrease in November?” and press **Ask**. Check the product, category and SQL tabs. The decline is ₹68,525 and the largest contribution is Headphones.
 4. In **Pricing Review**, open the sidebar. Enter `356.90` in **Extra loss limit in INR** and click **Apply limit**. Confirm a 10% pilot review. Enter `356.89` to see HOLD. Apply `356.90` again.
 5. Click **Download interactive review** in the sidebar. Open the newest HTML from Downloads. The custom limit should appear alongside ₹300, ₹500 and ₹1,200. Select any cap and press **Export report** inside the HTML to download that individual decision.
-6. For an optional live model check, start Ollama. Under **Local AI check**, click **Ask Qwen about November**. Check the selected facts against the sales data. A valid selection leaves eligibility unchanged. To test report classification separately, run `python check_step20.py --live` in another terminal with the same environment.
+6. For an optional live model check, start Ollama. Under **Local AI check**, click **Ask Qwen about November**. Check the selected facts against the sales data. A valid selection leaves eligibility unchanged. To test report classification separately, run `python check_sales_intent.py --live` in another terminal with the same environment.
 
 ## Troubleshooting
 

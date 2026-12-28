@@ -43,7 +43,7 @@ def main():
         )
         verify(sql, sample)
     print("PASS  Your query also works on a second dataset.")
-    print("Step 1 complete. Can you explain why we multiply quantity by unit_price?")
+    print("Completed-order counts and revenue verified on both datasets.")
 
 
 if __name__ == "__main__":

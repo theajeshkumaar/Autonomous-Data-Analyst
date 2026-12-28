@@ -1,4 +1,4 @@
-"""Run 'python check_step20.py' or add '--live' to try both questions with Ollama."""
+"""Run 'python check_sales_intent.py' or add '--live' to try both questions with Ollama."""
 import json
 import sys
 import unittest

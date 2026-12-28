@@ -1,7 +1,7 @@
 """Step 20. A local model proposes a report. The selected report runs in Python.
 
 Read in this order: classify, propose_period, run_review, order_effects.
-Run 'python check_step20.py --live' to test the model on your computer.
+Run 'python check_sales_intent.py --live' to test the model on your computer.
 """
 import calendar
 import http.client

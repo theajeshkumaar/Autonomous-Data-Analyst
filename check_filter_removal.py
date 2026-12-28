@@ -1,4 +1,4 @@
-"""Run python check_step54.py beside agent_scope.py with the original practice CSV.
+"""Run python check_filter_removal.py beside agent_scope.py with the original practice CSV.
 
 Tests use the real calculation code. Local history and model calls are simulated.
 No running Ollama server is required.

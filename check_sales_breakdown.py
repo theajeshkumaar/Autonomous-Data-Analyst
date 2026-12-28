@@ -1,4 +1,4 @@
-"""Run python check_step57.py beside agent_breakdown.py, using the practice CSV."""
+"""Run python check_sales_breakdown.py beside agent_breakdown.py, using the practice CSV."""
 import unittest
 from unittest.mock import patch
 
@@ -75,7 +75,7 @@ class BreakdownTests(unittest.TestCase):
         self.assertIn("Overall 93,497 85,702", body(result))
         self.assertIn("Overall 70 104 +34", body(result))
 
-    def test_step_55_still_works(self):
+    def test_metric_switching_preserves_breakdown(self):
         self.ask("Show revenue by category in November")
         self.ask("What about Office?")
         self.ask("What about average order value?")

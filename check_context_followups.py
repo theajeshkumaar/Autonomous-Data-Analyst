@@ -1,4 +1,4 @@
-"""Run python check_step52.py beside agent_context.py. No Ollama required.
+"""Run python check_context_followups.py beside agent_context.py. No Ollama required.
 
 The practice CSV, quality checks, SQL and Pandas are real. The two tests of
 the live path simulate local memory results and responses from Ollama.

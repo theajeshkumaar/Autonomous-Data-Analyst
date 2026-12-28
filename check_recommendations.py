@@ -1,4 +1,4 @@
-"""Run python check_step61.py with the practice CSV. No Ollama required."""
+"""Run python check_recommendations.py with the practice CSV. No Ollama required."""
 import unittest
 from dataclasses import replace
 from pathlib import Path

@@ -13,7 +13,7 @@ if __name__ == "__main__":
 import pandas as pd
 
 import analyst
-import check_step1
+import check_sales_totals
 import recommendation_checked as rec
 from compare_discounts import compare, choose
 from discount_policy import recommend
@@ -78,13 +78,13 @@ def main():
     # The original checker raises an error if either independent comparison fails.
     output = io.StringIO()
     with redirect_stdout(output):
-        check_step1.main()
-    check("Step 1 totals on both datasets", output.getvalue().count("PASS  ") == 2)
+        check_sales_totals.main()
+    check("Completed-order totals on both datasets", output.getvalue().count("PASS  ") == 2)
     check("Product SQL agrees with Python", product_query_matches())
     wrong = "SELECT COUNT(*), SUM(quantity * unit_price) FROM sales"
     rejected = False
     try:
-        check_step1.verify(wrong, analyst.DATA)
+        check_sales_totals.verify(wrong, analyst.DATA)
     except ValueError:
         rejected = True
     check("Incorrect totals are rejected", rejected)

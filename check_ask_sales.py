@@ -1,4 +1,4 @@
-"""Run python check_step19.py from the project folder with the original practice CSV."""
+"""Run python check_ask_sales.py from the project folder with the original practice CSV."""
 import unittest
 
 import pandas as pd

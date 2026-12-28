@@ -1,4 +1,4 @@
-"""Step 56 offline checks. Use the original practice CSV and run python check_step56.py."""
+"""Compare multiple sales metrics offline. Use the original practice CSV and run python check_metric_comparison.py."""
 import unittest
 from unittest.mock import patch
 

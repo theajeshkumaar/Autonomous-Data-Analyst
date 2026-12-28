@@ -12,12 +12,24 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
-STEPS = [f"check_step{i}" for i in (19, 20, 51, 52, 53, 54, 55, 56, 57, 59, 61)]
+SALES_TEST_MODULES = [
+    "check_ask_sales",
+    "check_sales_intent",
+    "check_chat_clarification",
+    "check_context_followups",
+    "check_filter_switching",
+    "check_filter_removal",
+    "check_metric_switching",
+    "check_metric_comparison",
+    "check_sales_breakdown",
+    "check_revenue_investigation",
+    "check_recommendations",
+]
 # Each command must finish successfully AND report its expected check count.
 SUITES = [
-    ("Sales and conversation", 147, ["-m", "unittest", "-q", *STEPS], "Ran 147 tests"),
+    ("Sales and conversation", 147, ["-m", "unittest", "-q", *SALES_TEST_MODULES], "Ran 147 tests"),
     ("Model guardrails", 12, ["check_guardrails.py"], "12/12 checks passed"),
-    ("Decision paths", 13, ["check_step50.py"], "13/13 decision checks passed"),
+    ("Decision paths", 13, ["check_agent_decisions.py"], "13/13 decision checks passed"),
     ("Discount backtest", 8, ["backtest_discount.py", "--check"], "8/8 checks passed"),
     ("Discount comparison", 12, ["compare_discounts.py", "--check"], "12/12 checks passed"),
     ("Loss policy", 12, ["discount_policy.py", "--check"], "12/12 checks passed"),
